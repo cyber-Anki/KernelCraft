@@ -1,4 +1,6 @@
-# Python
+venv/
+pycache/
+*.pyc
 __pycache__/
 *.py[cod]
 *$py.class
@@ -25,10 +27,7 @@ wheels/
 htmlcov/
 backend/venv/
 backend/.env
-
-# Node
 node_modules/
-dist/
 .env
 .DS_Store
 coverage/
